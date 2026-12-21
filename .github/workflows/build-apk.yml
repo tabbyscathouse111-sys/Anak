@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch: {}
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -22,13 +25,15 @@ jobs:
 
       - name: Tulis google-services.json dari secret
         if: ${{ secrets.GOOGLE_SERVICES_JSON != '' }}
+        env:
+          GOOGLE_SERVICES_B64: ${{ secrets.GOOGLE_SERVICES_JSON }}
         run: |
           mkdir -p app
-          echo "${{ secrets.GOOGLE_SERVICES_JSON }}" | base64 -d > app/google-services.json
+          echo "$GOOGLE_SERVICES_B64" | tr -d '[:space:]' | base64 -d > app/google-services.json
 
-      - name: Peringatan jika GOOGLE_SERVICES_JSON kosong
+      - name: Lewati google-services.json jika secret kosong
         if: ${{ secrets.GOOGLE_SERVICES_JSON == '' }}
-        run: echo "Melewati google-services.json (secret belum diisi)."
+        run: echo "GOOGLE_SERVICES_JSON belum diisi, langkah dilewati."
 
       - name: Beri izin eksekusi gradlew
         run: chmod +x gradlew
