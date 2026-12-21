@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kontrol Keluarga</string>
+
+    <string name="accessibility_service_description">
+        Dipakai oleh aplikasi Kontrol Keluarga untuk mendeteksi aplikasi yang sedang dibuka,
+        supaya aplikasi yang diblokir oleh orang tua bisa ditutup otomatis. Layanan ini aktif
+        karena sengaja dinyalakan oleh pengguna HP ini atau orang tuanya.
+    </string>
+
+    <string name="role_select_title">Kontrol Keluarga</string>
+    <string name="role_parent">Saya Orang Tua</string>
+    <string name="role_child">Ini HP Anak</string>
+
+    <string name="child_notice_title">HP ini dipantau</string>
+    <string name="child_notice_body">
+        Aplikasi Kontrol Keluarga aktif di HP ini. Orang tuamu bisa melihat lokasi HP ini,
+        mengunci HP dari jarak jauh, dan memblokir aplikasi tertentu. Ikon aplikasi ini selalu
+        ada di layar utama dan tidak disembunyikan.
+    </string>
+
+    <string name="notif_location_channel">Berbagi Lokasi</string>
+    <string name="notif_location_title">Lokasi sedang dibagikan ke orang tua</string>
+    <string name="notif_location_text">Kontrol Keluarga aktif memantau lokasi HP ini</string>
+
+    <string name="notif_block_channel">Pemblokiran Aplikasi</string>
+    <string name="lock_default_message">Anak kecil jangan main HP terus, nanti matanya bengkak dan sakit loh!</string>
+
+    <string name="blocked_app_title">Aplikasi ini diblokir</string>
+    <string name="blocked_app_body">Orang tuamu mengunci akses ke aplikasi ini.</string>
+
+    <string name="pairing_title">Hubungkan ke HP Orang Tua</string>
+    <string name="pairing_code_hint">Masukkan kode pasangan dari HP orang tua</string>
+
+    <string name="dashboard_title">Dasbor Orang Tua</string>
+    <string name="btn_lock_now">Kunci HP Sekarang</string>
+    <string name="btn_unlock_now">Buka Kunci</string>
+    <string name="btn_block_all">Blokir Semua Aplikasi</string>
+    <string name="btn_unblock_all">Izinkan Semua (sesuai whitelist)</string>
+    <string name="btn_manage_whitelist">Atur Aplikasi yang Diizinkan</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lock_background">#1A1A2E</color>
+    <color name="accent">#4A6FA5</color>
+    <color name="danger">#C0392B</color>
+</resources>
