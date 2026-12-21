@@ -1,0 +1,5 @@
+// GANTI file ini dengan google-services.json ASLI dari Firebase Console
+// (Project Settings → General → Your apps → Android app → Download google-services.json),
+// lalu hapus akhiran ".TEMPLATE" dari nama file ini sehingga menjadi "google-services.json".
+//
+// Package name yang harus kamu daftarkan di Firebase: com.parentalcontrol.app
