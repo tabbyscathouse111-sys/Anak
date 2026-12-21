@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.keystore
+*.jks
+
+# Jangan commit kredensial Firebase asli ke repo publik
+app/google-services.json
